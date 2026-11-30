@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Living Portrait</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main id="stage"><canvas id="canvas"></canvas></main>
+
+  <nav id="bar" class="glass">
+    <button id="mode" title="Choose mode (M)">💖</button>
+    <button id="play" title="Play / pause (Space)">▶</button>
+    <input id="seek" type="range" min="0" max="100" step="0.1" value="0" aria-label="Song position">
+    <span id="time">0:00</span>
+    <button id="replay" title="Replay heart intro (R)">♥</button>
+    <button id="record" title="Record video (V)">⏺</button>
+    <button id="full" title="Full screen (F)">⛶</button>
+    <button id="settings" title="Settings (S)"><img src="assets/gear.png" alt="Settings"></button>
+  </nav>
+
+  <aside id="panel" class="glass" hidden></aside>
+  <div id="modes" hidden></div>
+  <div id="toast" hidden></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/modes.js"></script>
+  <script src="js/photo.js"></script>
+  <script src="js/song.js"></script>
+  <script src="js/beats.js"></script>
+  <script src="js/music.js"></script>
+  <script src="js/portrait.js"></script>
+  <script src="js/cursor.js"></script>
+  <script src="js/effects.js"></script>
+  <script src="js/stickers.js"></script>
+  <script src="js/gallery.js"></script>
+  <script src="js/recorder.js"></script>
+  <script src="js/ui.js"></script>
+</body>
+</html>
